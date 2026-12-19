@@ -1,28 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Desktop</title>
-    <link rel="stylesheet" href="src/style/style.css">
+    <link rel="stylesheet" href="src/style/style.css" />
     <script src="src/js/main.js" defer></script>
-</head>
-<body>
+  </head>
+  <body>
     <div class="stage">
-        <div class="drawer" id="website-drawer"><p>a note for you</p></div>
-        <div class="drawer" id="drawing-drawer"><p>a drawing</p></div>
-        <div class="drawer" id="map-drawer"><p>a special place</p></div>
-        <div class="drawer" id="list-drawer"><p>a list</p></div>
-        <div class="drawer" id="song-drawer"><p>our song</p></div>
-    
-        <div class="desk">
-            <div class="object" id="website"></div>
-            <div class="object" id="drawing"></div>
-            <div class="object" id="map"></div>
-            <div class="object" id="list"></div>
-            <div class="object" id="song"></div>
-            <div class="magnifying-glass"></div>
-        </div>
+      <div
+        class="drawer"
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          padding: 1rem;
+        "
+        id="website-drawer"
+      >
+        <p>
+          "Whatever you do, don't reveal all your techniques in a YouTube video,
+          you fool, you moron."
+        </p>
+        <br />
+        <p style="text-align: left">— Sun Tzu, The Art of War(potato wars)</p>
+      </div>
+      <div
+        class="drawer"
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+        "
+        id="drawing-drawer"
+      >
+        <h3>Teto :3</h3>
+        <img
+          class="polaroid"
+          src="src/assets/teto.png"
+          style="height: 230px; width: 230px"
+          alt=""
+        />
+      </div>
+      <div
+        class="drawer"
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 1rem;
+        "
+        id="map-drawer"
+      >
+        <h3>A place??</h3>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51448047.603130996!2d28.92359014307426!3d38.090413688336206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5d68db1de53%3A0xf8d2ff4c763e3d46!2sRandom%20location*21*21!5e0!3m2!1sen!2sin!4v1797710003838!5m2!1sen!2sin"
+          width="400"
+          height="200"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+      </div>
+      <div
+        class="drawer"
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          padding: 1rem;
+        "
+        id="list-drawer"
+      >
+        <h3>Todo list</h3>
+        <ul>
+            <li>Eat some cake</li>
+            <li>Annoy some people</li>
+            <li>get new socks</li>
+            <li>clean my room</li>
+        </ul>
+      </div>
+      <div class="drawer" id="song-drawer">
+        <h3 style="text-align: center; padding: 3px">Music <3</h3>
+        <iframe
+          data-testid="embed-iframe"
+          style="border-radius: 12px"
+          src="https://open.spotify.com/embed/track/4sz2bObYc0FqcqxSIb5ZKu?utm_source=generator&si=f21a305c29064046"
+          width="100%"
+          height="152"
+          frameborder="0"
+          allowfullscreen=""
+          allow="
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            fullscreen;
+            picture-in-picture;
+          "
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <div class="desk">
+        <div class="object" id="website"></div>
+        <div class="object" id="drawing"></div>
+        <div class="object" id="map"></div>
+        <div class="object" id="list"></div>
+        <div class="object" id="song"></div>
+        <div class="magnifying-glass"></div>
+      </div>
     </div>
-</body>
+  </body>
 </html>
